@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'CookieRun-Regular';
+  font-weight: normal;
+  src: url('./assets/fonts/CookieRunFont_TTF/CookieRun Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'CookieRun-Bold';
+  font-weight: bold;
+  src: url('./assets/fonts/CookieRunFont_TTF/CookieRun Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'CookieRun-Black';
+  font-weight: w900;
+  src: url('./assets/fonts/CookieRunFont_TTF/CookieRun Black.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'SUIT-Bold';
+  font-weight: bold;
+  src: url('./assets/fonts/SUIT_woff2/SUIT-Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'SUIT-Heavy';
+  font-weight: bold;
+  src: url('./assets/fonts/SUIT_woff2/SUIT-Heavy.woff2') format('woff2');
+}
